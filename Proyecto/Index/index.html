@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sistema Deportivo – Préstamos institucionales</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav>
+  <div class="nav-brand">
+    <div class="brand-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+      </svg>
+    </div>
+    <div class="brand-text">
+      <h1>Sistema Deportivo</h1>
+      <p>Préstamos institucionales</p>
+    </div>
+  </div>
+
+  <div class="nav-actions">
+    <button class="btn-icon" title="Carrito">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+      </svg>
+    </button>
+    <button class="btn-icon" title="Perfil">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+      </svg>
+    </button>
+    <button class="btn-logout">
+      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/>
+      </svg>
+      Cerrar sesión
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════ MAIN ══════════ -->
+<main>
+  <div class="catalog-header">
+    <h2>Catálogo de Artículos Deportivos</h2>
+    <p>Selecciona los artículos que necesitas y especifica el tiempo de uso</p>
+  </div>
+
+  <div class="grid">
+
+    <!-- ── CARD 1 ── -->
+    <div class="card">
+      <div class="card-img-wrap">
+        <!--
+          📌 REEMPLAZA src="" con la ruta a tu imagen.
+          Ejemplo: src="imagenes/balon-futbol.jpg"
+        -->
+        <img src="" alt="Balón de Fútbol Profesional"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+             onload="this.nextElementSibling.style.display='none';">
+        <div class="img-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="7.5" r="1.5"/>
+          </svg>
+          <span>Balón de Fútbol Profesional</span>
+          <span style="font-size:.7rem;opacity:.7">Reemplaza src="" con tu imagen</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge">Fútbol</span>
+          <span class="disponibles">15 disponibles</span>
+        </div>
+        <div class="card-title">Balón de Fútbol Profesional</div>
+        <div class="card-desc">Balón oficial para entrenamientos y partidos</div>
+        <button class="btn-solicitar">Solicitar</button>
+      </div>
+    </div>
+
+    <!-- ── CARD 2 ── -->
+    <div class="card">
+      <div class="card-img-wrap">
+        <img src="" alt="Raqueta de Tenis Wilson"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+             onload="this.nextElementSibling.style.display='none';">
+        <div class="img-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="7.5" r="1.5"/>
+          </svg>
+          <span>Raqueta de Tenis Wilson</span>
+          <span style="font-size:.7rem;opacity:.7">Reemplaza src="" con tu imagen</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge">Tenis</span>
+          <span class="disponibles">8 disponibles</span>
+        </div>
+        <div class="card-title">Raqueta de Tenis Wilson</div>
+        <div class="card-desc">Raqueta profesional para jugadores intermedios</div>
+        <button class="btn-solicitar">Solicitar</button>
+      </div>
+    </div>
+
+    <!-- ── CARD 3 ── -->
+    <div class="card">
+      <div class="card-img-wrap">
+        <img src="" alt="Balón de Basketball Spalding"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+             onload="this.nextElementSibling.style.display='none';">
+        <div class="img-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="7.5" r="1.5"/>
+          </svg>
+          <span>Balón de Basketball Spalding</span>
+          <span style="font-size:.7rem;opacity:.7">Reemplaza src="" con tu imagen</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge">Basketball</span>
+          <span class="disponibles">12 disponibles</span>
+        </div>
+        <div class="card-title">Balón de Basketball Spalding</div>
+        <div class="card-desc">Balón oficial para entrenamientos</div>
+        <button class="btn-solicitar">Solicitar</button>
+      </div>
+    </div>
+
+    <!-- ── CARD 4 ── -->
+    <div class="card">
+      <div class="card-img-wrap">
+        <img src="" alt="Set de Pesas 20kg"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+             onload="this.nextElementSibling.style.display='none';">
+        <div class="img-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="7.5" r="1.5"/>
+          </svg>
+          <span>Set de Pesas 20kg</span>
+          <span style="font-size:.7rem;opacity:.7">Reemplaza src="" con tu imagen</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge">Fitness</span>
+          <span class="disponibles">10 disponibles</span>
+        </div>
+        <div class="card-title">Set de Pesas 20kg</div>
+        <div class="card-desc">Set completo de mancuernas ajustables</div>
+        <button class="btn-solicitar">Solicitar</button>
+      </div>
+    </div>
+
+    <!-- ── CARD 5 ── -->
+    <div class="card">
+      <div class="card-img-wrap">
+        <img src="" alt="Mat de Yoga Premium"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+             onload="this.nextElementSibling.style.display='none';">
+        <div class="img-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="7.5" r="1.5"/>
+          </svg>
+          <span>Mat de Yoga Premium</span>
+          <span style="font-size:.7rem;opacity:.7">Reemplaza src="" con tu imagen</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge">Yoga</span>
+          <span class="disponibles">20 disponibles</span>
+        </div>
+        <div class="card-title">Mat de Yoga Premium</div>
+        <div class="card-desc">Colchoneta antideslizante para yoga y pilates</div>
+        <button class="btn-solicitar">Solicitar</button>
+      </div>
+    </div>
+
+    <!-- ── CARD 6 ── -->
+    <div class="card">
+      <div class="card-img-wrap">
+        <img src="" alt="Guantes de Boxeo"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+             onload="this.nextElementSibling.style.display='none';">
+        <div class="img-placeholder">
+          <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="2"/><path d="m3 9 5-5 4 4 3-3 6 6"/><circle cx="8.5" cy="7.5" r="1.5"/>
+          </svg>
+          <span>Guantes de Boxeo</span>
+          <span style="font-size:.7rem;opacity:.7">Reemplaza src="" con tu imagen</span>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="card-meta">
+          <span class="badge">Boxeo</span>
+          <span class="disponibles">6 disponibles</span>
+        </div>
+        <div class="card-title">Guantes de Boxeo</div>
+        <div class="card-desc">Guantes profesionales de entrenamiento</div>
+        <button class="btn-solicitar">Solicitar</button>
+      </div>
+    </div>
+
+  </div><!-- /grid -->
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="brand-wrap">
+        <div class="brand-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+            <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+          </svg>
+        </div>
+        <div>
+          <h3>Sistema Deportivo</h3>
+          <span>Préstamos institucionales</span>
+        </div>
+      </div>
+      <p>Plataforma institucional para solicitud y gestión de préstamos de artículos deportivos.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Información</h4>
+      <ul>
+        <li><a href="#">Términos y condiciones</a></li>
+        <li><a href="#">Política de privacidad</a></li>
+        <li><a href="#">Preguntas frecuentes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        deportes@institucion.edu.co
+      </div>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.56 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        +57 (1) 234 5678
+      </div>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Campus Universitario, Edificio Deportivo
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Sistema Deportivo Institucional. Todos los derechos reservados.</span>
+    <span>Versión 1.0 • Sistema de Gestión de Préstamos</span>
+  </div>
+</footer>
+
+</body>
+</html>

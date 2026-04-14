@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div style="display:flex; min-height:100vh;">
+    <div class="sidebar">
+      <div class="sidebar-logo">
+        <div class="logo-icon">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <circle cx="8" cy="8" r="5" stroke="#fff" stroke-width="2" />
+            <path d="M5 8h6M8 5v6" stroke="#fff" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </div>
+        <div>
+          <div class="logo-text">SportSystem</div>
+          <div class="logo-sub">Gestión Deportiva</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <div class="nav-item active">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor">
+            <rect x="1" y="1" width="6" height="6" rx="1" />
+            <rect x="9" y="1" width="6" height="6" rx="1" />
+            <rect x="1" y="9" width="6" height="6" rx="1" />
+            <rect x="9" y="9" width="6" height="6" rx="1" />
+          </svg>
+          Dashboard
+        </div>
+        <div class="nav-item">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="4" width="12" height="10" rx="1" />
+            <path d="M5 4V3a1 1 0 011-1h4a1 1 0 011 1v1" />
+          </svg>
+          Inventario
+        </div>
+        <div class="nav-item">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M3 8h10M3 5h10M3 11h6" />
+          </svg>
+          Préstamos
+        </div>
+        <div class="nav-item">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="2,12 6,7 9,10 14,4" />
+          </svg>
+          Reportes
+        </div>
+        <div class="nav-item">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="8" cy="8" r="2" />
+            <path d="M8 2v2M8 12v2M2 8h2M12 8h2" />
+          </svg>
+          Configuración
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="logout">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M10 3h3a1 1 0 011 1v8a1 1 0 01-1 1h-3M7 11l3-3-3-3M10 8H2" />
+          </svg>
+          Cerrar Sesión
+        </div>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="top-bar">
+        <div>
+          <div class="page-title">Dashboard</div>
+          <div class="page-sub">Bienvenido al Sistema de Gestión Deportiva</div>
+        </div>
+        <div style="display:flex;align-items:center;">
+          <button class="export-btn">Exportar Reporte</button>
+          <div class="avatar">JD</div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-top">
+            <div class="stat-icon" style="background:#e4f9f0;">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#22c88a" stroke-width="1.5">
+                <circle cx="8" cy="8" r="5" />
+                <path d="M5 8h6M8 5v6" />
+              </svg>
+            </div>
+            <span class="stat-badge badge-up">▲ 12%</span>
+          </div>
+          <div class="stat-num">247</div>
+          <div class="stat-label">Total Activos</div>
+          <div class="stat-bar">
+            <div class="stat-bar-inner" style="width:60%;background:#22c88a;"></div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top">
+            <div class="stat-icon" style="background:#e8f0fd;">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#3b82f6" stroke-width="1.5">
+                <rect x="2" y="2" width="12" height="12" rx="1" />
+                <path d="M5 8h6M8 5v6" />
+              </svg>
+            </div>
+            <span class="stat-badge badge-up">▲ 8%</span>
+          </div>
+          <div class="stat-num">42</div>
+          <div class="stat-label">Préstamos Activos</div>
+          <div class="stat-bar">
+            <div class="stat-bar-inner" style="width:40%;background:#3b82f6;"></div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top">
+            <div class="stat-icon" style="background:#fef5e4;">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#f59e0b" stroke-width="1.5">
+                <polyline points="2,11 6,6 9,9 14,3" />
+              </svg>
+            </div>
+            <span class="stat-badge badge-up">▲ 5%</span>
+          </div>
+          <div class="stat-num">205</div>
+          <div class="stat-label">Disponibles</div>
+          <div class="stat-bar">
+            <div class="stat-bar-inner" style="width:75%;background:#f59e0b;"></div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-top">
+            <div class="stat-icon" style="background:#fdeaea;">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#ef4444" stroke-width="1.5">
+                <circle cx="8" cy="8" r="5" />
+                <path d="M8 5v3M8 11v.5" />
+              </svg>
+            </div>
+            <span class="stat-badge badge-dn">▼ 3%</span>
+          </div>
+          <div class="stat-num">8</div>
+          <div class="stat-label">En Mantenimiento</div>
+          <div class="stat-bar">
+            <div class="stat-bar-inner" style="width:20%;background:#ef4444;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card" style="margin-bottom:20px;">
+        <div class="section-title">Categorías Más Usadas</div>
+        <div class="section-sub">Distribución por tipo</div>
+        <div class="cat-grid" style="margin-bottom:0;">
+          <div class="cat-card">
+            <div class="cat-dot" style="background:#22c88a;"></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span class="cat-name">Balones</span>
+                <span class="cat-pct">35%</span>
+              </div>
+              <div class="cat-bar-wrap">
+                <div class="cat-bar-inner" style="width:35%;background:#22c88a;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="cat-card">
+            <div class="cat-dot" style="background:#3b82f6;"></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span class="cat-name">Calzado</span>
+                <span class="cat-pct">28%</span>
+              </div>
+              <div class="cat-bar-wrap">
+                <div class="cat-bar-inner" style="width:28%;background:#3b82f6;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="cat-card">
+            <div class="cat-dot" style="background:#f59e0b;"></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span class="cat-name">Equipos</span>
+                <span class="cat-pct">22%</span>
+              </div>
+              <div class="cat-bar-wrap">
+                <div class="cat-bar-inner" style="width:22%;background:#f59e0b;"></div>
+              </div>
+            </div>
+          </div>
+          <div class="cat-card">
+            <div class="cat-dot" style="background:#8b5cf6;"></div>
+            <div style="flex:1;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <span class="cat-name">Accesorios</span>
+                <span class="cat-pct">15%</span>
+              </div>
+              <div class="cat-bar-wrap">
+                <div class="cat-bar-inner" style="width:15%;background:#8b5cf6;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-card">
+        <div class="section-title">Actividad Reciente</div>
+        <div class="section-sub">Últimas acciones en el sistema</div>
+        <div class="activity-item">
+          <div class="act-icon">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#3b82f6" stroke-width="1.5">
+              <rect x="2" y="4" width="12" height="10" rx="1" />
+              <path d="M5 4V3a1 1 0 011-1h4a1 1 0 011 1v1" />
+            </svg>
+          </div>
+          <div>
+            <div class="act-title">Préstamo registrado</div>
+            <div class="act-meta">Balón de Fútbol #45 <span class="act-dot"></span> Carlos Rodríguez <span
+                class="act-dot"></span> Hace 5 min</div>
+          </div>
+        </div>
+        <div class="activity-item">
+          <div class="act-icon">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#22c88a" stroke-width="1.5">
+              <path d="M2 8l4 4 8-8" />
+            </svg>
+          </div>
+          <div>
+            <div class="act-title">Devolución completada</div>
+            <div class="act-meta">Zapatillas Running #23 <span class="act-dot"></span> Ana Martínez <span
+                class="act-dot"></span> Hace 12 min</div>
+          </div>
+        </div>
+        <div class="activity-item">
+          <div class="act-icon">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#22c88a" stroke-width="1.5">
+              <circle cx="8" cy="8" r="5" />
+              <path d="M8 5v3M11 8H8" />
+            </svg>
+          </div>
+          <div>
+            <div class="act-title">Nuevo activo agregado</div>
+            <div class="act-meta">Raqueta de Tenis Pro <span class="act-dot"></span> Admin <span class="act-dot"></span>
+              Hace 1 hora</div>
+          </div>
+        </div>
+        <div class="activity-item">
+          <div class="act-icon">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="#f59e0b" stroke-width="1.5">
+              <circle cx="8" cy="8" r="5" />
+              <path d="M8 5v3M8 11v.5" />
+            </svg>
+          </div>
+          <div>
+            <div class="act-title">Mantenimiento programado</div>
+            <div class="act-meta">Bicicleta Estática #12 <span class="act-dot"></span> Sistema <span
+                class="act-dot"></span> Hace 2 horas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+
+</html>
